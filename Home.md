@@ -67,5 +67,3 @@ Try the latest version:
 * Full TypeScript support
 * CI/CD ready (GitHub Actions)
 
-
-
